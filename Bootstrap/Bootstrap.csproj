@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="wwwroot\img - Cópia\**" />
+    <Content Remove="wwwroot\img - Cópia\**" />
+    <EmbeddedResource Remove="wwwroot\img - Cópia\**" />
+    <None Remove="wwwroot\img - Cópia\**" />
+  </ItemGroup>
+
+</Project>
